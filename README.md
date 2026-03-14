@@ -12,9 +12,9 @@ My work combines **econometrics, satellite imagery, and high-performance computi
 
 <p align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=alejandro-cardiles&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&langs_count=8&theme=tokyonight"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alejandro-cardiles&layout=compact&langs_count=8&theme=tokyonight"/>
 
 </p>
 
@@ -113,7 +113,7 @@ I'm interested in collaborating on projects related to:
 
 ## Profile Views
 
-![](https://komarev.com/ghpvc/?username=YOUR_USERNAME\&color=blue)
+![](https://komarev.com/ghpvc/?username=alejandro-cardiles\&color=blue)
 
 ---
 
